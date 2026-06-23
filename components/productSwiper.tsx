@@ -28,7 +28,7 @@ export default function ProductSwiper(props: SwiperProps) {
           slidesPerView={5}
           spaceBetween={10}
           allowTouchMove={false}
-          loop={true}
+          // loop={true}
           preventClicksPropagation={false}
           navigation={{
             prevEl: `.prevbut${props.id}`,
@@ -44,8 +44,8 @@ export default function ProductSwiper(props: SwiperProps) {
                     {(el.quantity > 0 && (
                       <p className=" font-bold text-sm text-green-600">Есть в наличии</p>
                     )) || (
-                      <p className=" font-bold text-sm text-amber-600">Ожидает поставки</p>
-                    )}
+                        <p className=" font-bold text-sm text-amber-600">Ожидает поставки</p>
+                      )}
                     <img src="/uzi copy.png" alt="Product Image" />
                     <p className="text-sm truncate">{el.name}</p>
                     <p className="mt-3 text-md font-bold">{el.price} руб.</p>

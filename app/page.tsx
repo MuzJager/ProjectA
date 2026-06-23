@@ -13,7 +13,7 @@ export default async function Home() {
   const typesTolko = await prisma.type.findMany({
     where: { categoryID: 26 },
   });
-  const typesRasp= await prisma.type.findMany({
+  const typesRasp = await prisma.type.findMany({
     where: { categoryID: 27 },
   });
   const novinki: {
@@ -58,6 +58,7 @@ export default async function Home() {
       rasp.push(...resp);
     }
   });
+  console.log(novinki)
   return (
     <main>
       <HomeSwiper></HomeSwiper>
@@ -162,15 +163,15 @@ export default async function Home() {
       <section className="px-[15%]">
         <div>
           <h2 className="text-2xl font-bold">Новинки</h2>
-          <ProductSwiper id={1} products={novinki} categoryId={25} />
+          <ProductSwiper id={1} products={novinki} categoryId={1} />
         </div>
         <div>
           <h2 className="text-2xl font-bold">Только у нас</h2>
-          <ProductSwiper id={2} products={tolko} categoryId={26} />
+          <ProductSwiper id={2} products={tolko} categoryId={2} />
         </div>
         <div>
           <h2 className="text-2xl font-bold">Распродажа</h2>
-          <ProductSwiper id={3} products={rasp} categoryId={27} />  
+          <ProductSwiper id={3} products={rasp} categoryId={3} />
         </div>
       </section>
     </main>
